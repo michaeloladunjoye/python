@@ -1,0 +1,8 @@
+{
+  // Point VS Code to the project's virtual environment python.
+  // Update this path if you recreate the venv in a different location.
+  "python.defaultInterpreterPath": "C:\\Users\\OWNER\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  // Keep the older setting as well for compatibility with older VS Code/Python extensions
+  "python.pythonPath": "C:\\Users\\OWNER\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "claudeCodeChat.permissions.yoloMode": true
+}

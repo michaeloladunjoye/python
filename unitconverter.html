@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>unit converter</title>
+    </head>
+  <body>
+    <h1 style="padding-left: 350px; font-family: cursive;">cm to inch converter</h1>
+    <p style="font-size: larger;">this game converts cm to inches</p>
+    <p style="width: 17%;font-size: x-large;">
+    step1:enter in the value 
+    step2:press ok
+    step3:there is your value</p>
+    <p id="demo"></p>
+
+<script>
+    let cm= parseInt(prompt("enter the value"));
+let inch = cm * 0.393701;
+let n = inch.toFixed(2);
+document.getElementById("demo").innerHTML = n + "inches";
+</script>
+  </body>
+</html>

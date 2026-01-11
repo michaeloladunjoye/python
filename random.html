@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="padding-left:75% ;">random guessing game</h1>
+    <p>in this game you have to guess the number i am thinking of hint:it is from 1 to 10</p>
+    <h2>enjoy!</h2>
+<script>
+let secretNumber=Math.floor(Math.random() * 10) + 1
+let gg =prompt("guess the number i am thinking of hint:its from 1 to 10")
+let ifstatment; if (secretNumber==gg) {
+ifstatment="nice one you got it"
+}
+
+else{
+  
+ifstatment="better luck next time my score was " + secretNumber
+document.getElementById("demo").innerHTML = ifstatment;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <style>
+      body {
+        margin: 0;
+      }
+
+      .nav {
+        width: 100%;
+        background: #0000ff;
+        /* position: relative; */
+        display: flex;
+        justify-content: center;
+      }
+
+      .navBar {
+        position: fixed;
+        top: 0;
+        z-index: 10;
+        width: 90%;
+        height: 80px;
+        background-color: #0a0a0a;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50px;
+        margin: 20px auto 0px;
+      }
+
+      .innerNavBar {
+        display: flex;
+        /* justify-content: space-between; */
+        width: 100%;
+        padding: 15px;
+        align-items: center;
+        /* justify-content: center; */
+      }
+
+      .first {
+        width: 30%;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .second {
+        width: 30%;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .innerNavBar button {
+        background-color: rgb(255, 123, 0);
+        padding: 10px 15px;
+        border-radius: 25px;
+        border: none;
+        color: white;
+        height: 50px;
+        font-size: medium;
+        font-weight: 600;
+        width: 100px;
+      }
+
+      .logo {
+        width: 40%;
+        /* border: 5px solid red; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .hellobar button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 10%;
+        padding: 13px 30px;
+        border-radius: 25px;
+      }
+
+      .right {
+        position: absolute;
+        right: 0px;
+        width: 400px;
+        padding: 50px;
+      }
+
+      .introduction {
+        width: 100vw;
+        margin: auto;
+        text-align: center;
+      }
+
+      .hero {
+        /* display: flex; */
+        /* background: #bbff00; */
+        width: 100%;
+        height: 100vh;
+      }
+
+      .intro {
+        padding: auto;
+      }
+
+      .hello {
+        padding: 10px;
+        border: solid 2px #000;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        width: 50px;
+        margin: auto;
+      }
+      .quote {
+        float: left;
+        width: 700px;
+        padding: 70px;
+        font-weight: 100;
+        font-size: smaller;
+      }
+      .otherright {
+        float: right;
+        width: 10px;
+        border: 3px solid #73ad21;
+      }
+      .otherleft {
+        float: left;
+        width: 10px;
+        border: 3px solid #0000ff;
+      }
+
+      .card {
+        width: 300px;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .card-title {
+        font-size: 24px;
+        color: white;
+        margin-bottom: 10px;
+      }
+
+      .card-content {
+        color: #f0f0f0;
+        margin-bottom: 20px;
+      }
+
+      .image-container {
+        width: 100%;
+        height: 200px;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+
+      .clipped-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 100%, 0% 100%);
+      }
+
+      .floating-button {
+        position: absolute;
+        left: 7%;
+        bottom: 2%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.3);
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .floating-button:hover {
+        background: rgba(255, 255, 255, 0.4);
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+      }
+    </style>
+    <main class="container" style="display: block">
+      <!-- Navigation Bar -->
+      <div class="nav">
+        <div class="navBar">
+          <div class="innerNavBar">
+            <div class="first">
+              <button>Home</button>
+              <button>About</button>
+              <button>Service</button>
+            </div>
+
+            <div class="logo">LOGO</div>
+
+            <div class="second">
+              <button>Resume</button>
+              <button>Project</button>
+              <button>Contact</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <div class="hero" style="min-height: 750px; width: 100%">
+        <div class="emma" style="padding-top: 120px; margin: 0px auto 0px">
+          <div class="intro">
+            <div class="hello">Hello!</div>
+            <div
+              class="myName"
+              style="
+                text-align: center;
+                font-size: xxx-large;
+                font-weight: 900;
+                margin: 30px 0px 0px 0px;
+              "
+            >
+              My name <span style="color: red">Michael</span>, <br />
+              I'm a product desginer
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 90%;
+            margin: 0px auto;
+          "
+        >
+          <!-- The first div  -->
+          <div style="width: 33.3%" class="left2">
+            <div style="font-size: large; font-weight: 400; color: dimgray">
+              Michael is a hard working employee and will be a very valuable
+              asset to the company : recommended by previous employer
+            </div>
+          </div>
+
+          <!-- The center div  -->
+          <div
+            style="
+              width: 33.3%;
+
+              display: flex;
+              justify-content: center;
+            "
+            class="center2"
+          >
+            <div class="profilePic" style="z-index: 0">
+              <img
+                src="profilePic.png"
+                alt="dave's potrait"
+                style="height: auto; max-width: 100%"
+              />
+            </div>
+
+            <div style="position: absolute; z-index: -1; top: 500px">
+              <img
+                src="Ellipse 1.png"
+                style="height: auto; max-width: 100%"
+                alt="Circle"
+              />
+            </div>
+          </div>
+
+          <!-- The last div  -->
+          <div style="width: 33.3%; text-align: right" class="right2">
+            <!-- <img src="star photo.jpg" alt="star image" style="height:auto ; max-width:30%;"/> -->
+            <img src="star-svgrepo-com.svg" alt="star" style="height: 18px" />
+            <img src="star-svgrepo-com.svg" alt="star" style="height: 18px" />
+            <img src="star-svgrepo-com.svg" alt="star" style="height: 18px" />
+            <img src="star-svgrepo-com.svg" alt="star" style="height: 18px" />
+            <img src="star-svgrepo-com.svg" alt="star" style="height: 18px" />
+            <div style="font-size: xx-large; font-weight: 800">10 years</div>
+            Experience
+          </div>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div
+        class="services"
+        style="
+          background-color: #000;
+          background-image: url(./bg.jpg);
+          background-size: cover;
+          background-position: center;
+          box-shadow: 6px 4px 6px rgba(0, 0, 0, 0.3);
+          min-height: 500px;
+          width: 100%;
+          position: relative;
+          z-index: 1;
+          border-radius: 30px;
+          margin-bottom: 100px;
+        "
+      >
+        <div
+          style="
+            position: relative;
+            color: #ffffff;
+            width: 90%;
+            margin: auto;
+            padding: 50px 0px;
+            height: 100%;
+          "
+        >
+          <div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-bottom: 50px;
+              "
+            >
+              <h1>My<span style="color: darkorange"> Services</span></h1>
+              <div style="width: 30%">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </div>
+            </div>
+            <div style="display: flex; min-height: 400px">
+              <div style="width: 33.33%;display: flex;justify-content: center">
+                <div class="card">
+                  <h2 class="card-title">UI/UX DESIGN</h2>
+                  <p class="card-content"></p>
+                  <div class="image-container">
+                    <img
+                      src="./mountain.jpg"
+                      alt="Random mountain image"
+                      class="clipped-image"
+                    />
+                  </div>
+                  <button class="floating-button">Click me</button>
+                </div>
+              </div>
+              <div style="width: 33.33%;display: flex;justify-content: center">
+                <div class="card">
+                  <h2 class="card-title">UI/UX DESIGN</h2>
+                  <p class="card-content"></p>
+                  <div class="image-container">
+                    <img
+                      src="./mountain.jpg"
+                      alt="Random mountain image"
+                      class="clipped-image"
+                    />
+                  </div>
+                  <button class="floating-button">Click me</button>
+                </div>
+
+                
+              </div>
+              <div style="width: 33.33%;display: flex;justify-content: center"><div class="card">
+                <h2 class="card-title">UI/UX DESIGN</h2>
+                <p class="card-content"></p>
+                <div class="image-container">
+                  <img
+                    src="./mountain.jpg"
+                    alt="Random mountain image"
+                    class="clipped-image"
+                  />
+                </div>
+                <button class="floating-button">Click me</button>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
+
