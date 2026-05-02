@@ -34,10 +34,8 @@ def astar(graph, start, goal, heuristic):
             continue
             
         for neighbor in graph[current]:
-            # G-cost is simply +1 for each step (unweighted graph)
             new_cost = g_score[current] + 1
-            
-            # Better path found?
+        
             if neighbor not in g_score or new_cost < g_score[neighbor]:
                 came_from[neighbor] = current
                 g_score[neighbor] = new_cost
@@ -45,6 +43,7 @@ def astar(graph, start, goal, heuristic):
                 heapq.heappush(open_set, (f_score[neighbor], neighbor))
     
     return None  # No path
+
 
 
 # Simple grid graph
